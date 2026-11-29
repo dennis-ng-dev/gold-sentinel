@@ -1,42 +1,6 @@
 {
   "history": [
     {
-      "timestamp": "2026-08-31T07:00:00+07:00",
-      "slot": "2026-08-31T07:00",
-      "date": "2026-08-31",
-      "hour": 7,
-      "minute": 0,
-      "price": 4462.3,
-      "change": 7.38,
-      "change_pct": 0.17,
-      "high": 4466.995,
-      "low": 4434.81,
-      "source": "goldapi.io",
-      "sjc_buy": 166.7,
-      "sjc_sell": 169.7,
-      "sjc_source": "estimated",
-      "sjc_real": false,
-      "sjc_updated": ""
-    },
-    {
-      "timestamp": "2026-08-31T10:30:00+07:00",
-      "slot": "2026-08-31T10:30",
-      "date": "2026-08-31",
-      "hour": 10,
-      "minute": 30,
-      "price": 4424.200195,
-      "change": 0,
-      "change_pct": 0,
-      "high": 0,
-      "low": 0,
-      "source": "gold-api.com",
-      "sjc_buy": 165.5,
-      "sjc_sell": 168.5,
-      "sjc_source": "estimated",
-      "sjc_real": false,
-      "sjc_updated": ""
-    },
-    {
       "timestamp": "2026-08-31T17:30:00+07:00",
       "slot": "2026-08-31T17:30",
       "date": "2026-08-31",
@@ -7847,13 +7811,31 @@
       "sjc_source": "estimated",
       "sjc_real": false,
       "sjc_updated": ""
+    },
+    {
+      "timestamp": "2026-11-29T13:00:00+07:00",
+      "slot": "2026-11-29T13:00",
+      "date": "2026-11-29",
+      "hour": 13,
+      "minute": 0,
+      "price": 3650.0,
+      "change": 0,
+      "change_pct": 0,
+      "high": 0,
+      "low": 0,
+      "source": "gold-api.com",
+      "sjc_buy": 140.9,
+      "sjc_sell": 143.9,
+      "sjc_source": "estimated",
+      "sjc_real": false,
+      "sjc_updated": ""
     }
   ],
   "latest": {
-    "timestamp": "2026-11-29T06:00:00+07:00",
-    "slot": "2026-11-29T06:00",
+    "timestamp": "2026-11-29T13:00:00+07:00",
+    "slot": "2026-11-29T13:00",
     "date": "2026-11-29",
-    "hour": 6,
+    "hour": 13,
     "minute": 0,
     "price": 3650.0,
     "change": 0,
@@ -9489,10 +9471,10 @@
       "sjc_updated": ""
     },
     {
-      "timestamp": "2026-11-29T06:00:00+07:00",
-      "slot": "2026-11-29T06:00",
+      "timestamp": "2026-11-29T13:00:00+07:00",
+      "slot": "2026-11-29T13:00",
       "date": "2026-11-29",
-      "hour": 6,
+      "hour": 13,
       "minute": 0,
       "price": 3650.0,
       "change": 0,
@@ -9507,6 +9489,6 @@
       "sjc_updated": ""
     }
   ],
-  "updated_at": "2026-11-29T06:27:56.579219+07:00",
-  "total_records": 436
+  "updated_at": "2026-11-29T13:25:23.263272+07:00",
+  "total_records": 435
 }
