@@ -1,24 +1,6 @@
 {
   "history": [
     {
-      "timestamp": "2026-09-28T05:30:00+07:00",
-      "slot": "2026-09-28T05:30",
-      "date": "2026-09-28",
-      "hour": 5,
-      "minute": 30,
-      "price": 4260.5,
-      "change": 0,
-      "change_pct": 0,
-      "high": 0,
-      "low": 0,
-      "source": "gold-api.com",
-      "sjc_buy": 160.3,
-      "sjc_sell": 163.3,
-      "sjc_source": "estimated",
-      "sjc_real": false,
-      "sjc_updated": ""
-    },
-    {
       "timestamp": "2026-09-28T10:30:00+07:00",
       "slot": "2026-09-28T10:30",
       "date": "2026-09-28",
@@ -6209,14 +6191,32 @@
       "sjc_source": "estimated",
       "sjc_real": false,
       "sjc_updated": ""
+    },
+    {
+      "timestamp": "2026-12-27T06:00:00+07:00",
+      "slot": "2026-12-27T06:00",
+      "date": "2026-12-27",
+      "hour": 6,
+      "minute": 0,
+      "price": 3636.98999,
+      "change": 0,
+      "change_pct": 0,
+      "high": 0,
+      "low": 0,
+      "source": "gold-api.com",
+      "sjc_buy": 140.5,
+      "sjc_sell": 143.5,
+      "sjc_source": "estimated",
+      "sjc_real": false,
+      "sjc_updated": ""
     }
   ],
   "latest": {
-    "timestamp": "2026-12-27T01:30:00+07:00",
-    "slot": "2026-12-27T01:30",
+    "timestamp": "2026-12-27T06:00:00+07:00",
+    "slot": "2026-12-27T06:00",
     "date": "2026-12-27",
-    "hour": 1,
-    "minute": 30,
+    "hour": 6,
+    "minute": 0,
     "price": 3636.98999,
     "change": 0,
     "change_pct": 0,
@@ -7851,11 +7851,11 @@
       "sjc_updated": ""
     },
     {
-      "timestamp": "2026-12-27T01:30:00+07:00",
-      "slot": "2026-12-27T01:30",
+      "timestamp": "2026-12-27T06:00:00+07:00",
+      "slot": "2026-12-27T06:00",
       "date": "2026-12-27",
-      "hour": 1,
-      "minute": 30,
+      "hour": 6,
+      "minute": 0,
       "price": 3636.98999,
       "change": 0,
       "change_pct": 0,
@@ -7869,6 +7869,6 @@
       "sjc_updated": ""
     }
   ],
-  "updated_at": "2026-12-27T01:40:55.510462+07:00",
+  "updated_at": "2026-12-27T06:27:38.315426+07:00",
   "total_records": 345
 }
