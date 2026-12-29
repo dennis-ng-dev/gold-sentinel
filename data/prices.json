@@ -1,24 +1,6 @@
 {
   "history": [
     {
-      "timestamp": "2026-09-30T23:30:00+07:00",
-      "slot": "2026-09-30T23:30",
-      "date": "2026-09-30",
-      "hour": 23,
-      "minute": 30,
-      "price": 4162.100098,
-      "change": 0,
-      "change_pct": 0,
-      "high": 0,
-      "low": 0,
-      "source": "gold-api.com",
-      "sjc_buy": 157.2,
-      "sjc_sell": 160.2,
-      "sjc_source": "estimated",
-      "sjc_real": false,
-      "sjc_updated": ""
-    },
-    {
       "timestamp": "2026-10-01T04:00:00+07:00",
       "slot": "2026-10-01T04:00",
       "date": "2026-10-01",
@@ -6173,45 +6155,45 @@
       "sjc_source": "estimated",
       "sjc_real": false,
       "sjc_updated": ""
-    }
-  ],
-  "latest": {
-    "timestamp": "2026-12-29T20:00:00+07:00",
-    "slot": "2026-12-29T20:00",
-    "date": "2026-12-29",
-    "hour": 20,
-    "minute": 0,
-    "price": 3591.540039,
-    "change": 0,
-    "change_pct": 0,
-    "high": 0,
-    "low": 0,
-    "source": "gold-api.com",
-    "sjc_buy": 139.1,
-    "sjc_sell": 142.1,
-    "sjc_source": "estimated",
-    "sjc_real": false,
-    "sjc_updated": ""
-  },
-  "daily": [
+    },
     {
-      "timestamp": "2026-09-30T23:30:00+07:00",
-      "slot": "2026-09-30T23:30",
-      "date": "2026-09-30",
-      "hour": 23,
+      "timestamp": "2026-12-30T03:30:00+07:00",
+      "slot": "2026-12-30T03:30",
+      "date": "2026-12-30",
+      "hour": 3,
       "minute": 30,
-      "price": 4162.100098,
+      "price": 3544.629883,
       "change": 0,
       "change_pct": 0,
       "high": 0,
       "low": 0,
       "source": "gold-api.com",
-      "sjc_buy": 157.2,
-      "sjc_sell": 160.2,
+      "sjc_buy": 137.6,
+      "sjc_sell": 140.6,
       "sjc_source": "estimated",
       "sjc_real": false,
       "sjc_updated": ""
-    },
+    }
+  ],
+  "latest": {
+    "timestamp": "2026-12-30T03:30:00+07:00",
+    "slot": "2026-12-30T03:30",
+    "date": "2026-12-30",
+    "hour": 3,
+    "minute": 30,
+    "price": 3544.629883,
+    "change": 0,
+    "change_pct": 0,
+    "high": 0,
+    "low": 0,
+    "source": "gold-api.com",
+    "sjc_buy": 137.6,
+    "sjc_sell": 140.6,
+    "sjc_source": "estimated",
+    "sjc_real": false,
+    "sjc_updated": ""
+  },
+  "daily": [
     {
       "timestamp": "2026-10-01T20:30:00+07:00",
       "slot": "2026-10-01T20:30",
@@ -7831,8 +7813,26 @@
       "sjc_source": "estimated",
       "sjc_real": false,
       "sjc_updated": ""
+    },
+    {
+      "timestamp": "2026-12-30T03:30:00+07:00",
+      "slot": "2026-12-30T03:30",
+      "date": "2026-12-30",
+      "hour": 3,
+      "minute": 30,
+      "price": 3544.629883,
+      "change": 0,
+      "change_pct": 0,
+      "high": 0,
+      "low": 0,
+      "source": "gold-api.com",
+      "sjc_buy": 137.6,
+      "sjc_sell": 140.6,
+      "sjc_source": "estimated",
+      "sjc_real": false,
+      "sjc_updated": ""
     }
   ],
-  "updated_at": "2026-12-29T20:25:42.914175+07:00",
+  "updated_at": "2026-12-30T03:54:57.460246+07:00",
   "total_records": 343
 }
